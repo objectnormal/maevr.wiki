@@ -4,7 +4,7 @@
 
 The event server is hosted at Heroku. The codebase is currently hosted at Bitbucket for privacy, though it isn't really an issue.
 
-The URL is currently [maevr.herokuapp.com].
+The URL is currently [maevr.herokuapp.com](http://maevr.herokuapp.com/).
 
 ## Client
 
