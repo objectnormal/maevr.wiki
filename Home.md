@@ -24,7 +24,7 @@ It would certainly be possible to host the client side of the experience at any 
 
 Redirecting to these URLs from a vanity address, though, is fine. Embedding may be an issue because of cross-origin security limitations in WebGL when textures are hosted on a different domain than the one currently being viewed.
 
-# Services
+## Services
 
 The current/proposed architecture uses Heroku for the clock-syncing server and GitHub Pages for the client. CloudFlare would be the recommended CDN, and Hover the recommended domain provider for a custom domain. Object Normal can set this up end to end and hand over the accounts.
 
