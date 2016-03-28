@@ -8,7 +8,7 @@ The only function of the server is to trigger a start event on clients connected
 
 When an event is not happening, there's no reason for this server to be active.
 
-## Client
+# Client
 
 Client code is currently hosted on GitHub Pages for easy development and deployment. Privacy isn't really an issue because all of the assets would be public, anyway. GitHub is robust enough to host the final version, and could be made even more reliable by using a free CDN service like CloudFlare.
 
