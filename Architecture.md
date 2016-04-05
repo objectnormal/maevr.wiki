@@ -4,7 +4,7 @@ The setup for MAEVR consists of server and client components. The client has two
 
 The live server is hosted at Heroku on a node in Europe—the closest node to Israel. The codebase is written in node.js and is currently hosted at BitBucket for privacy. The URL is [maevr.herokuapp.com](http://maevr.herokuapp.com/). Hitting it directly will just redirect to the normal client page.
 
-The only function of the server is to trigger a start event on clients connected for a live performance. It provides a simple interface to send that event. To handle 600 people, the server will require additional Heroku "dynos" at a small cost. These are very easy to spin up and down, which can happen immediately before an event.
+The only function of the server is to trigger a start event on clients connected for a live performance. It provides a simple interface to send that event. To handle more than 250 people, the server will require additional Heroku "dynos" at a small cost. These are very easy to spin up and down, which can happen immediately before an event.
 
 When an event is not happening, there's no reason for this server to be active.
 
