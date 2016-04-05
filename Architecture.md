@@ -17,7 +17,7 @@ Client code is hosted on GitHub Pages for easy development and deployment. Priva
 
 * http://maevr.vertigomusic.com/
 
-  This is the primary endpoint and defaults to either static or live mode depending on a setting in`index.html`.
+  Defaults to either static or live mode depending on a setting in`index.html`.
 
 * http://maevr.vertigomusic.com/#static
   
@@ -35,4 +35,6 @@ Client code is hosted on GitHub Pages for easy development and deployment. Priva
 
   Secondary redirect to the above.
 
+* http://maevr.herokuapp.com/
 
+  Websocket and admin server, not visible to users.
